@@ -26,3 +26,4 @@ IF = Token("IF", [("i", False), ("f", False)])
 ID = Token("ID", [(letters, False), (letters + numbers, True)])
 ELSE = Token("ELSE", [("e", False), ("l", False), ("s", False), ("e", False)])
 SKIP = Token("WS", [(space, False), (space, True)], skip=True)
+TOKENS = [IF, ELSE, ID, SKIP]
