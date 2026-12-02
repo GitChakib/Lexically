@@ -3,6 +3,8 @@ from Automata import all_states, split_groups, union, remove_epsilon, subset_div
 from Tokens import letters, numbers, space, epsilon
 
 #character sets we know by name, biggest first
+
+
 KNOWN_SETS = [("Letters + Numbers", letters + numbers),
               ("Letters", letters),
               ("Numbers", numbers),
