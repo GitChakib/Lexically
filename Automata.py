@@ -331,6 +331,8 @@ def minimize(start):
         return None
 
     # first partition: split by "is it final, and for which token"
+
+    
     block = {}
     kinds = {}
     for s in states:
@@ -449,8 +451,6 @@ def printAutomata(start):
                 
                 print (f"{currentState.name} Is Final! --> {currentState.token_name}")
 
-
-                #comment for testing
 
 
 
