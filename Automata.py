@@ -256,7 +256,7 @@ def subset_diviser(start, tokens):
     return dfa_start, table
 
 
-def tokenize(start, text, tokens):
+def tokenize(start, text, tokens, include_skipped=False):
 
 #runs a block of text through the deterministic automaton and returns the list of tokens found.
 #at each position it keeps reading as long as an arrow exists, remembers the LAST final state it
@@ -299,7 +299,7 @@ def tokenize(start, text, tokens):
 
         name, end = last_final
 
-        if name not in skip_names:
+        if name not in skip_names or include_skipped:
             result.append({"token": name, "lexeme": text[pos:end], "line": line, "column": column})
 
         pos = end
@@ -332,7 +332,7 @@ def minimize(start):
 
     # first partition: split by "is it final, and for which token"
 
-    
+
     block = {}
     kinds = {}
     for s in states:
