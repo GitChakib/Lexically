@@ -1,4 +1,5 @@
 [theme]
 base = "dark"
-primaryColor = "#ff1874"
-font = "monospace"
+primaryColor = "#ff2d7a"
+backgroundColor = "#032064"
+secondaryBackgroundColor = "#000c4f"

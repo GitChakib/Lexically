@@ -48,11 +48,13 @@ def to_dot(start):
         return text.replace("\\", "\\\\").replace('"', '\\"')
 
     lines = ["digraph automaton {",
-             "  rankdir=LR;",
-             '  node [shape=ellipse, width=0.6, height=0.6, fontname="Helvetica", fontsize=11];',
-             '  edge [fontname="Helvetica"];',
-             '  __start [shape=point, label=""];',
-             f"  __start -> {start.name};"]
+         "  rankdir=LR;",
+         '  bgcolor="#000c4f";',
+         '  node [shape=ellipse, width=0.6, height=0.6, fontname="Helvetica", fontsize=11, '
+         'color="#ff2d7a", penwidth=2, fontcolor="#ffffff"];',
+         '  edge [fontname="Helvetica", color="#ffffff", fontcolor="#ffffff"];',
+         '  __start [shape=point, label="", color="#ff2d7a"];',
+         f"  __start -> {start.name};"]
 
     states = all_states(start)
 
