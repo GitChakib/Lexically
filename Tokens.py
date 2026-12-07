@@ -4,6 +4,7 @@
 letters = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"
 numbers = "0123456789"
 space = " \t\n\r"
+tab = "\n"
 epsilon = None       #ε transitions are counted as None since the character ε adds a character when epsilon in reality is empty
 
 
@@ -41,6 +42,9 @@ FOR = Token("FOR", [("f", False), ("o", False), ("r", False)])
 COMMA = Token("COMMA", [(",", False)])
 BRACKET_OPEN = Token("BRACKET_OPEN", [("{", False)])
 BRACKET_CLOSE = Token("BRACKET_CLOSE", [("}", False)])
-TOKENS = [IF, ELSE, SKIP, EQUALITY, AFFECT, VALUE, ADDITION, SUBTRACTION, MULTIPLICATION, BRACKET_OPEN, BRACKET_CLOSE, DO, WHILE, PARENTHESIS_OPEN, PARENTHESIS_CLOSE, LESS_THAN, MORE_THAN, FOR,
+PRINT = Token("PRINT", [("p", False), ("r", False), ("i", False), ("n", False), ("t", False)])
+
+
+TOKENS = [IF, ELSE, PRINT, SKIP, EQUALITY, AFFECT, VALUE, ADDITION, SUBTRACTION, MULTIPLICATION, BRACKET_OPEN, BRACKET_CLOSE, DO, WHILE, PARENTHESIS_OPEN, PARENTHESIS_CLOSE, LESS_THAN, MORE_THAN, FOR,
           COMMA, ID
           ]

@@ -31,17 +31,25 @@ def describe(chars):
 
     return f"{len(chars)} characters"
 
+def is_lexeme_end(s):
+    # a final state is a real "end of lexeme" unless it just continues
+    # into another final state of the same token (e.g. 'e', 'el', 'els' -> ID)
+    if not s.is_final:
+        return False
+    for chars, target in s.transitions:
+        if target is not s and target.is_final and target.token_name == s.token_name:
+            return False
+    return True
+
 
 def to_dot(start):
 
-
-
-    def clean(text):                                              
+    def clean(text):
         return text.replace("\\", "\\\\").replace('"', '\\"')
 
     lines = ["digraph automaton {",
              "  rankdir=LR;",
-             '  node [shape=circle, fontname="Helvetica"];',
+             '  node [shape=ellipse, width=0.6, height=0.6, fontname="Helvetica", fontsize=11];',
              '  edge [fontname="Helvetica"];',
              '  __start [shape=point, label=""];',
              f"  __start -> {start.name};"]
@@ -49,12 +57,12 @@ def to_dot(start):
     states = all_states(start)
 
     for s in states:
-        if s.is_final:
-            lines.append(f'  {s.name} [shape=doublecircle, label="{s.name}\\n{clean(str(s.token_name))}"];')
+        if is_lexeme_end(s):                      # <- changed from: if s.is_final:
+            lines.append(f'  {s.name} [peripheries=2, label="{s.name}\\n{clean(str(s.token_name))}"];')
 
     for s in states:
 
-        merged = {}                                          
+        merged = {}
         for chars, target in s.transitions:
             merged.setdefault(target, []).append(describe(chars))
 
@@ -105,6 +113,7 @@ def transition_table(start):
         rows.append(row)
 
     return rows
+
 
 
 def build_all(tokens):
