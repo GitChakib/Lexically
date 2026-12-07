@@ -416,41 +416,6 @@ def build_machine(tokens):
 
     return mini
 
-def printAutomata(start):
-
-#function for taking the start of the automata and traverses with each iteration printing the transitions of the next state
-
-    visitedState = []
-    toVisit = [start]
-
-    while toVisit:
-
-        currentState = toVisit.pop(0)
-
-        if currentState in visitedState:
-            continue
-        visitedState.append(currentState)
-
-        for chars, nextState in currentState.transitions:
-
-            if chars == letters :
-
-                print (f"{currentState.name} --Letters--> {nextState.name}") #only for simplyfying letters instead of mashup of letters
-
-            elif chars == letters + numbers:
-
-                print (f"{currentState.name} --Letters + Numbers--> {nextState.name}") #only for simplyfying letters instead of mashup of letters and numbers
-
-            else:
-
-              print(f"{currentState.name} --{chars}--> {nextState.name}") #only for simplyfying letters instead of mashup of letters and numbers
-
-            toVisit.append(nextState)
-
-        if currentState.is_final == True:
-                
-                print (f"{currentState.name} Is Final! --> {currentState.token_name}")
-
 
 
 

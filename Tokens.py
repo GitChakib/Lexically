@@ -20,10 +20,27 @@ class Token:
 
 #every token is a tuple of a name and a list of characters and whether they can be repeated
 
-space = " \t" 
 
 IF = Token("IF", [("i", False), ("f", False)]) 
 ID = Token("ID", [(letters, False), (letters + numbers, True)])
 ELSE = Token("ELSE", [("e", False), ("l", False), ("s", False), ("e", False)])
 SKIP = Token("WS", [(space, False), (space, True)], skip=True)
-TOKENS = [IF, ELSE, ID, SKIP]
+EQUALITY = Token("EQUALITY", [("=", False), ("=", False)])
+AFFECT = Token("AFFECT", [("=", False)])
+VALUE = Token("VALUE", [(numbers, True)])
+ADDITION = Token("ADDITION", [("+", False)])
+SUBTRACTION = Token("SUBTRACTION", [("-", False)])
+MULTIPLICATION = Token("MULTIPLICATION", [("*", False)])
+DO = Token("DO", [("d", False), ("o", False)])
+WHILE = Token("WHILE", [("w", False), ("h", False), ("i", False), ("l", False), ("e", False)])
+PARENTHESIS_OPEN = Token("PARENTHESIS_OPEN", [("(", False)])
+PARENTHESIS_CLOSE = Token("PARENTHESIS_CLOSE", [(")", False)])
+LESS_THAN = Token("LESS_THAN", [("<", False)])
+MORE_THAN = Token("MORE_THAN", [(">", False)])
+FOR = Token("FOR", [("f", False), ("o", False), ("r", False)])
+COMMA = Token("COMMA", [(",", False)])
+BRACKET_OPEN = Token("BRACKET_OPEN", [("{", False)])
+BRACKET_CLOSE = Token("BRACKET_CLOSE", [("}", False)])
+TOKENS = [IF, ELSE, SKIP, EQUALITY, AFFECT, VALUE, ADDITION, SUBTRACTION, MULTIPLICATION, BRACKET_OPEN, BRACKET_CLOSE, DO, WHILE, PARENTHESIS_OPEN, PARENTHESIS_CLOSE, LESS_THAN, MORE_THAN, FOR,
+          COMMA, ID
+          ]
