@@ -31,15 +31,6 @@ def describe(chars):
 
     return f"{len(chars)} characters"
 
-def is_lexeme_end(s):
-
-  
-    if not s.is_final:
-        return False
-    for chars, target in s.transitions:
-        if target is not s and target.is_final and target.token_name == s.token_name:
-            return False
-    return True
 
 
 def to_dot(start):
