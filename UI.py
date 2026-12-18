@@ -10,7 +10,7 @@ st.title("Lexical Analyzer & Automata Visualizer")
 
 @st.cache_resource
 def get_machine(names):
-    # names is a tuple of token names; TOKENS order is kept so priorities stay the same
+    
     return build_all([t for t in TOKENS if t.name in names])
 
 
@@ -26,17 +26,17 @@ if uploaded is not None:
     code = uploaded.read().decode("utf-8")
     st.code(code)
 
-# ---------- 2. find which tokens appear (using the full machine) ----------
+
 full = get_machine(tuple(t.name for t in TOKENS))
 found = tokenize(full["mini"], code, TOKENS, include_skipped=True)
 
 used = tuple(t.name for t in TOKENS if t.name in {x["token"] for x in found})
 errors = [x for x in found if x["token"] == "ERROR"]
 
-# show whitespace characters readably: ' ' and '\n' instead of invisible text
+
 tokens = [{**x, "lexeme": repr(x["lexeme"])} for x in found]
 
-# ---------- 3. token table ----------
+
 st.subheader("Tokens")
 if errors:
     st.warning(f"{len(errors)} unrecognized character(s) found.")
@@ -45,7 +45,6 @@ else:
 
 st.dataframe(tokens, use_container_width=True, hide_index=True)
 
-# ---------- 4. automata (built only from the tokens that appear) ----------
 st.subheader("Automata")
 
 if not used:

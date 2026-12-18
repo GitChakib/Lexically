@@ -2,7 +2,7 @@
 from Automata import all_states, split_groups, union, remove_epsilon, subset_diviser, minimize
 from Tokens import letters, numbers, space, epsilon
 
-#character sets we know by name, biggest first
+
 
 
 KNOWN_SETS = [("Letters + Numbers", letters + numbers),
@@ -32,8 +32,8 @@ def describe(chars):
     return f"{len(chars)} characters"
 
 def is_lexeme_end(s):
-    # a final state is a real "end of lexeme" unless it just continues
-    # into another final state of the same token (e.g. 'e', 'el', 'els' -> ID)
+
+  
     if not s.is_final:
         return False
     for chars, target in s.transitions:
@@ -59,7 +59,7 @@ def to_dot(start):
     states = all_states(start)
 
     for s in states:
-        if s.is_final:                      # <- changed from: if s.is_final:
+        if s.is_final:                     
             lines.append(f'  {s.name} [peripheries=2, label="{s.name}\\n{clean(str(s.token_name))}"];')
 
     for s in states:
