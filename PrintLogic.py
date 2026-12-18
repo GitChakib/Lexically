@@ -59,7 +59,7 @@ def to_dot(start):
     states = all_states(start)
 
     for s in states:
-        if is_lexeme_end(s):                      # <- changed from: if s.is_final:
+        if s.is_final:                      # <- changed from: if s.is_final:
             lines.append(f'  {s.name} [peripheries=2, label="{s.name}\\n{clean(str(s.token_name))}"];')
 
     for s in states:
