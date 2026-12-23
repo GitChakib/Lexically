@@ -61,14 +61,14 @@ x = 0
 **Output :**
 
 
-1) DFA Transition table and NFA graph :
+**1) DFA Transition table and NFA graph :**
    
 <img width="653" height="852" alt="image" src="https://github.com/user-attachments/assets/da1c3995-5e2b-42f6-9625-a0cd55aef6cf" />
 
 
 <img width="885" height="505" alt="image" src="https://github.com/user-attachments/assets/cf453939-1e83-405a-8247-df0ff2e41908" />
 
-2) Minimized DFA table and graph :
+**2) Minimized DFA table and graph :**
 
   <img width="588" height="851" alt="image" src="https://github.com/user-attachments/assets/9fb5bd71-960f-4ab9-9c43-9cdf8e8e2adb" />
 
@@ -76,11 +76,11 @@ x = 0
   <img width="1203" height="855" alt="image" src="https://github.com/user-attachments/assets/19049ca6-0c7f-4f6d-90e3-2b139af6a43b" />
 
 
-3) Subset construction table :
+**3) Subset construction table :**
 
    <img width="873" height="518" alt="image" src="https://github.com/user-attachments/assets/743798e7-db2e-41aa-9d9a-c737f785adba" />
 
-4) State merging table :
+**4) State merging table :**
 
  <img width="902" height="509" alt="image" src="https://github.com/user-attachments/assets/9591a57e-8e83-49d3-8f45-46e0cce6328d" />
 
