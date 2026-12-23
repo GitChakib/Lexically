@@ -35,12 +35,12 @@ To tokenize, the lexer walks the minimized DFA from each position, remembers the
 
 ```
 .
-├── Automata.py     # State class, NFA/DFA construction, minimization, tokenizer
-├── Tokens.py       # Character sets, Token class, and the token definitions
-├── PrintLogic.py   # Graphviz DOT output and transition tables (build_all)
-├── UI.py           # Streamlit app
+├── Automata.py     
+├── Tokens.py       
+├── PrintLogic.py   
+├── UI.py         
 └── .streamlit/
-    └── config.toml # Optional theme settings
+    └── config.toml 
 ```
 
 ## Getting started
