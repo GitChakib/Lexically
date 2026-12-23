@@ -46,7 +46,7 @@
 
 <div align="center">
 
-**Input :**
+ <h3 align="center"> Input :  </h3>
 
 
 ```bash
@@ -62,7 +62,7 @@ x = 0
 ```
 
 
-**Output :**
+ <h3 align="center"> Output  </h3>
 
 </br>
 
@@ -112,7 +112,7 @@ x = 0
 ### Prerequisites
 
 - **NONE** if you want to use the hoster (view website section on top of the page)
-- If you want to run locally :
+- If you want to run locally (for custom tokens) :
 - **Language:** Python 3.14
 - **Libraries:** Streamlit and Graphviz (latest versions)
 
