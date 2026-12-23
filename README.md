@@ -33,6 +33,9 @@
      
 -  **Longest-match tokenizer** that runs on the minimized DFA, reports line and column for every token, and marks unrecognized characters as ERROR.
 
+   <img width="1789" height="601" alt="image" src="https://github.com/user-attachments/assets/a7a4c586-f9f9-48ec-a136-a0cf68461e5d" />
+
+
 -  **Streamlit UI**
 
 -  **Automata built only from the custom made tokens**
