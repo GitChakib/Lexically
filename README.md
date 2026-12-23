@@ -21,7 +21,7 @@
 
 ---
 
-## ⚡ Features
+##  Features
 
 -  **Token definitions as data**: each token is a name plus a list of (characters, repeats) pieces.
   
@@ -115,6 +115,10 @@ x = 0
 
 ##  Getting Started
 
-bash
+```bash
 pip install streamlit
+
+pip install graphviz
+
 streamlit run UI.py
+```
