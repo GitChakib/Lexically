@@ -62,13 +62,15 @@ x = 0
 **Output :**
 
 </br>
+
 **1) DFA Transition table and NFA graph :**
    
-<img width="653" height="852" alt="image" src="https://github.com/user-attachments/assets/da1c3995-5e2b-42f6-9625-a0cd55aef6cf" />
+<img width="885" height="505" alt="image" src="https://github.com/user-attachments/assets/cf453939-1e83-405a-8247-df0ff2e41908" />
 </br>
 
 
-<img width="885" height="505" alt="image" src="https://github.com/user-attachments/assets/cf453939-1e83-405a-8247-df0ff2e41908" />
+
+<img width="653" height="852" alt="image" src="https://github.com/user-attachments/assets/da1c3995-5e2b-42f6-9625-a0cd55aef6cf" />
 </br>
 
 **2) Minimized DFA table and graph :**
