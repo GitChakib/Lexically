@@ -46,7 +46,7 @@
 
 <div align="center">
 
- <h3 align="center"> Input :  </h3>
+ <h2 align="center"> Input :  </h2>
 
 
 ```bash
@@ -62,7 +62,7 @@ x = 0
 ```
 
 
- <h3 align="center"> Output  </h3>
+ <h2 align="center"> Output :  </h2>
 
 </br>
 
